@@ -1,0 +1,33 @@
+**Winlocker**
+
+Привет, винлокер блокируется такие функции системы:
+
+    Ctrl+Shift+Esc
+    Alt+Tab
+    Alt+F4
+    Alt+Esc
+    Win (L/R)
+    F12
+    XButton1/XButton2
+    WM_CLOSE
+    Esc
+    Ctrl+Alt+Del — SAS
+    DisableTaskMgr = 1 — диспетчер задач через политику
+    Автозагрузка: HKCU\Run, HKLM\Run, Task Scheduler ONLOGON
+Снимается всё только после верного пароля 123
+
+Hi, a winlocker blocks the following system functions:
+
+    Ctrl+Shift+Esc
+    Alt+Tab
+    Alt+F4
+    Alt+Esc
+    Win (L/R)
+    F12
+    XButton1/XButton2
+    WM_CLOSE
+    Esc
+    Ctrl+Alt+Del — SAS
+    DisableTaskMgr = 1 — Task Manager via policy
+    Autostart: HKCU\Run, HKLM\Run, Task Scheduler ONLOGON
+Everything is removed only after the correct password 123
