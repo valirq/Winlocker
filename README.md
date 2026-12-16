@@ -31,3 +31,5 @@ Hi, a winlocker blocks the following system functions:
     DisableTaskMgr = 1 — Task Manager via policy
     Autostart: HKCU\Run, HKLM\Run, Task Scheduler ONLOGON
 Everything is removed only after the correct password 123
+
+<img src="Noq.png" alt="Winlocker" width="640">
